@@ -10,16 +10,16 @@ Connects a Transaction to a Program with a split amount and a Chart of Accounts 
 |---|---|---|
 | **Allocation ID** | formula | Auto-generated: Transaction Description + Autonumber. Primary display identifier. |
 | **Allocated Amount** | currency | The portion of the transaction amount assigned to this program and COA code. |
-| **Transactions** | link -> Transactions | The Transaction this allocation splits. |
-| **Staff** | lookup | Field Staff Profile linked through the Transaction. Reference only. |
-| **Staff Email** | lookup | Staff email pulled through the Transaction. |
-| **Amount Pending Reconciliation (from Transaction)** | lookup | Remaining unallocated amount on the linked Transaction. When this reaches 0, the transaction is fully reconciled. |
+| **Expenses** | link → Transactions | The Transaction this allocation splits. |
+| **Field Staff Profiles (from Expenses)** | lookup |  |
+| **Email (from Field Staff Profiles) (from Expenses)** | lookup |  |
+| **Amount Pending Reconciliation (from Expenses)** | lookup |  |
 | **Status** | formula | Returns "Completed" when Amount Pending Reconciliation = 0; otherwise blank. |
-| **Description (from Transaction)** | lookup | Transaction description pulled for context. |
-| **Program Linked** | link -> Programs | The Program this portion of the expense is charged to. |
-| **Category** | link -> Reconciliation Accounts | The Chart of Accounts code this expense is classified under. Determines which FIN \| Reconciled rollup on Programs it feeds. |
+| **Description (from Expenses)** | lookup |  |
+| **Program Linked** | link → Programs | The Program this portion of the expense is charged to. |
+| **Category** | link → Reconciliation Accounts | The Chart of Accounts code this expense is classified under. Determines which FIN \| Reconciled rollup on Programs it feeds. |
 | **Airtable Finance Reference (from Category)** | lookup | Internal Airtable finance label from the linked Reconciliation Account. |
-| **Statements** | link -> Statements | The Statement linked through the transaction. |
+| **Statements** | link → Statements | The Statement linked through the transaction. |
 | **Reconciliation Visibility (from Statements)** | lookup | HQ Related or Field Related, pulled from the linked Statement. |
 | **text Reconciliation Visibility (from Statements)** | formula | Plain-text version of Reconciliation Visibility for filtering. |
 | **Receipt** | multipleAttachments | Receipt for this expense. Required for reconciliation unless the "I don't have a receipt" checkbox is checked. |

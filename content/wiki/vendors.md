@@ -12,13 +12,13 @@ Directory of all vendors used across programs — hotels, transport providers, a
 | **Id** | formula | Returns the Airtable Record ID. Used internally for cross-table references. |
 | **Category** | link → HBH Categories | HBH category (Accommodations, Meals, Transportation, Activities, etc.). Used to filter vendors by type. |
 | **Destinations** | link → Destinations | The destination(s) where this vendor operates. |
-| **Country** | lookup | Country pulled from the linked Destination. |
-| **Country Code** | lookup | Dialing code pulled from the linked Destination's country. |
 | **Full Address** | richText | Complete physical address of the vendor. |
 | **Google Maps Location Link** | url | Google Maps link to the vendor's location. |
 | **Location** | link → Locations | The specific location record for this vendor's site. |
+| **Country** | lookup | Country pulled from the linked Destination. |
 | **Contact Name** | singleLineText | Primary contact person at this vendor. |
 | **Email** | email | Primary contact email. |
+| **Country Code** | lookup | Dialing code pulled from the linked Destination's country. |
 | **Phone Number** | phoneNumber | Phone number excluding country code. |
 | **Website** | url | Vendor website. |
 | **Payment Information Additional Notes** | richText | Any special instructions for sending payment to this vendor (intermediary banks, reference fields, preferred method). |
@@ -37,15 +37,21 @@ Directory of all vendors used across programs — hotels, transport providers, a
 | **Currency (Financial Details)** | link → Currencies | Currency the vendor accepts for payment. |
 | **Address (Financial Details)** | richText | Bank or registered address for wire transfer purposes. |
 | **Account Number** | singleLineText | Bank account number. |
-| **Account Type** | singleSelect | Type of bank account.<br>Options: Checkings · Savings |
+| **Account Type** | singleSelect | Type of bank account.<br>Options: Checkings · Savings ·  |
 | **Routing Number** | singleLineText | US ACH routing number (US accounts only). |
 | **SWIFT/BIC Code** | singleLineText | SWIFT or BIC code for international wire transfers. |
 | **IBAN Number** | singleLineText | IBAN number (European and some international accounts). |
 | **Finance Information Update** | lastModifiedTime | Last time any of the financial detail fields (Beneficiary Name, Account Number, SWIFT, etc.) changed. |
 | **Vendor Rating** | singleSelect | Overall quality rating based on program experience.<br>Options: Highlight · Recommended · Acceptable · Caution · Avoid · NA |
-| **Price Range** | singleSelect | Relative cost tier for this vendor.<br>Options: $ · $$ · $$$ · $$$$ · $$$$$ · NA |
+| **Price Range** | singleSelect | Relative cost tier for this vendor.<br>Options: $$$$$ · $$$$ · $$$ · $$ · $ · NA |
 | **Vendor Registered In Bank** | checkbox | Checked once Finance has registered this vendor's banking details in the company's bank portal. Required before the first wire transfer. |
 | **Vendor Registration Timestamp** | lastModifiedTime | When the Vendor Registered In Bank checkbox was last changed. |
+| **Vetting Status** | singleSelect | Vendor vetting processes status required by Risk.<br>Options: Not Started · In-Progress · Complete · Not Applicable |
+| **Vetting Review Type** | multipleSelects | Options: New · Annual Check-In · Periodic · Triggered |
+| **Vendor Type Dependencies** | formula | Displays vetting requirements and links based on vendor category, including forms and document instructions. |
+| **Vetting Status Timestamp** | lastModifiedTime |  |
+| **Vetting Completed On** | date | Set automatically by the 'Vetting Completed On' automation when Vetting Status becomes Complete. Used by Vetting Expiration. |
+| **Vetting Expiration** | formula | Days until re-vetting is due (365 days after Vetting Completed On). Warns at 30 days. |
 
 ## Related tables
 

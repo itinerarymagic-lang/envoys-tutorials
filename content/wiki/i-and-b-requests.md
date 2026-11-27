@@ -11,7 +11,7 @@ Separate from Programs and depends on a linked I&B Google Sheet. This is where a
 | Field | Type | Description |
 |---|---|---|
 | **Itinerary Name** | multilineText | Itinerary Name Source of Truth. The name here has to match all other outside sources so automations work properly. Make sure this is the name exactly you are using throughout any process. |
-| **I&B Status** | singleSelect | Current stage of the request through the RFP pipeline. Drives the Date Sent to PT and Delivery Time calculations.<br>Options: RFP \| Request Received · RFP \| Itinerary & Budget Triggered · RFP \| Add'l Info Needed from PT · RFP \| Waiting for Pricing · RFP \| Delivered to PT · RFP \| Minor Adjustments · Proposal Approved - Migrate to Programs · Proposal Rejected · Cancelled · Samples · Archived |
+| **I&B Status** | singleSelect | Current stage of the request through the RFP pipeline. Drives the Date Sent to PT and Delivery Time calculations.<br>Options: RFP \| Request Received · RFP \| Itinerary & Budget Triggered · RFP \| Add'l Info Needed from PT · RFP \| Waiting for Pricing · RFP \| Delivered to PT · RFP \| Minor Adjustments · Proposal Approved \| Migrate to Programs · I&B Migration Complete · Proposal Rejected · Cancelled · Samples · Archived |
 | **Itinerary & Budget Link** | url | Link to Itinerary & Budget Google Sheet. |
 | **PT Program Notes** | url | PT Program Notes Link from Hubspot |
 | **Destination** | link → Destinations | Select a Destination from the list. If unavailable, add the Destination in the Destination Database first. |
@@ -21,7 +21,7 @@ Separate from Programs and depends on a linked I&B Google Sheet. This is where a
 | **Program Type** | singleSelect | Classifies the request by the school's geography and whether the program is mandatory or optional.<br>Options: US/CA School - Mandatory Program · International School - Mandatory Program · US/CA School - Optional Program · International School - Optional Program · Other · hubspot |
 | **Category** | singleSelect | Internal effort/complexity/turnover classification for the request.<br>Options: Core · Specialized · Explore · Gamble · Other |
 | **I&B Builder** | link → Field Staff Profiles | The individual (HQ/CC/FS) building the itinerary and budget for this request. |
-| **I&B Build Mode** | singleSelect | Building involvement from different parties. Outsourced dependencies result in longer turnovers.<br>Options: Internally - Full · Internally - Country Coordinator Support · Internally - DMC Support · Country Coordinator - Full · DMC - Full · Other |
+| **I&B Build Mode** | singleSelect | Building involvement from different parties. Outsourced dependencies result in longer turnovers.<br>Options: Other · Internally - Full · Internally - Country Coordinator Support · Internally - DMC Support · Country Coordinator - Full · DMC - Full |
 | **OPS Due Date** | date | Ops due date to deliver the completed I&B back to PT. |
 | **Date Received by Ops** | createdTime | Timestamp the request record was created. |
 | **Date Sent to PT** | formula | Stamps the moment I&B Status updated to "RFP \| Delivered to PT". Blank until delivered. |
@@ -31,7 +31,7 @@ Separate from Programs and depends on a linked I&B Google Sheet. This is where a
 | **School** | link → Schools | The school making the I&B request. |
 | **School Name** | lookup | School Name pulled from the linked School record. If name is wrong, or selected a wrong record, update School link or School Name directly in the record details. |
 | **Student Ages** | singleSelect | Grade band of the participating students, US standards.<br>Options: Middle School · Upper School · Faculty · Other |
-| **Dates Flexibility** | singleSelect | Whether the school can move the proposed travel dates.<br>Options: Yes · No |
+| **Dates Flexibility** | singleSelect | Whether the school can move the proposed travel dates.<br>Options: No · Yes |
 | **Start Date** | date | Proposed arrival date at the destination. Should match the I&B. |
 | **End Date** | date | Proposed departure date from the destination. Should match the I&B. |
 | **Ground Days** | formula | Days on the ground: End Date minus Start Date, plus one. |
@@ -60,6 +60,7 @@ Separate from Programs and depends on a linked I&B Google Sheet. This is where a
 | **Status For Pricing** | singleSelect | Pipeline category whether Finance is pricing a brand-new itinerary or re-pricing an existing one.<br>Options: Re-Pricing · New Itinerary |
 | **Additional Information For Pricing** | richText | Context required for pricing the request that isn't captured in the structured fields. |
 | **Last Modified Time** | lastModifiedTime | Last time any field on this record changed. |
+| **HBH Resubmission** | checkbox | Ticked by STEP 0 – Reset Program for HBH Resubmission. Blocks STEP 5 (LOI POD email) from firing again when STEP 4 is re-run. Do not untick. |
 
 ## Related tables
 

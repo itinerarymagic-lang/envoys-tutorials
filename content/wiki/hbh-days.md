@@ -11,7 +11,7 @@ Day-level scaffolding for the Hour-by-Hour itinerary. One record per day per pro
 | **Id** | formula | Auto-generated label: "Day N : Date Formula \| Program Name". Primary display identifier. |
 | **Day #** | formula | Returns "Day N" from the Day Number. Display label for views. |
 | **Program** | link → Programs | The Program this day belongs to. |
-| **Program Name** | lookup | Program Name pulled from the linked Program. |
+| **Program Name (from Program)** | lookup |  |
 | **Start Date (from Program)** | lookup | Program Start Date pulled from the linked Program. Used to calculate the day's calendar date. |
 | **Day Number** | number | Sequential day number within the program (Day 1 = arrival day). Used in the date formula and in the Id. |
 | **Date** | date | Manual date entry for this day, if set independently of the formula. Used for HBH creation Automation. No need to modify. |

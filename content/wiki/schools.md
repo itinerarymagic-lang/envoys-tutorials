@@ -24,7 +24,13 @@ Partner school directory. Each record is one school. Programs, I&B Requests, and
 | **School's Local Currency** | link → Currencies | The currency the school uses for billing. Drives the Final Land Price in Local Currency on Programs. |
 | **School People Directory** | link → School Faculty & Staff Directory | All faculty and staff contacts at this school. |
 | **Exchange Rate to USD** | lookup | Exchange rate for the school's local currency, pulled from the linked Currency record. |
-| **Logo** | multipleAttachments | School logo. Used in school-facing documents and dashboards. COMING SOON: AN AUTOMATIC LOGO RETRIEVER FOR SCHOOL FACING ELEMENTS. |
+| **School Image Banner** | multipleAttachments | School logo. Used in school-facing documents and dashboards. COMING SOON: AN AUTOMATIC LOGO RETRIEVER FOR SCHOOL FACING ELEMENTS. |
+| **School Domain** | url | School domain. Needed for Logo Automation extraction. |
+| **logo.dev link** | formula |  |
+| **Permanent Login Link \| Softr** | url |  |
+| **Softr \| User Status** | singleSelect | Status of this school's user in the Softr School Portal (envoys-schools.softr.app). Written by the Softr workflow 'School Portal \| Manage User' when an IM uses the Send invite / Activate / Deactivate / Refresh status buttons. Do not edit manually.<br>Options: Not in Softr · Not invited · Invited · Pending verification · Pending setup · Activated · Deactivated |
+| **Softr \| Last Login** | dateTime | Last time this school's user was seen in the Softr School Portal. Empty = never logged in. Written by the Softr workflow 'School Portal \| Manage User'. Do not edit manually. |
+| **Softr \| Status Checked At** | dateTime | When Softr User Status / Last Login were last refreshed from Softr. Written by the Softr workflow 'School Portal \| Manage User'. Do not edit manually. |
 
 ## Related tables
 

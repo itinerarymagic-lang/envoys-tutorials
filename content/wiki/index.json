@@ -1,7 +1,7 @@
 {
   "title": "System Wiki — Live Schema",
   "intro": "Field-level documentation for every table in the ENVOYS | V.0 Airtable base. Choose a table from the list to see what each of its fields is for.",
-  "updated": "September 2, 2026",
+  "updated": "November 27, 2026",
   "tables": [
     {
       "id": "i-and-b-requests",
@@ -130,6 +130,14 @@
     {
       "id": "vendor-payments",
       "title": "Vendor Payments"
+    },
+    {
+      "id": "stripe-payments",
+      "title": "Stripe Payments"
+    },
+    {
+      "id": "inventory",
+      "title": "Inventory"
     }
   ]
 }

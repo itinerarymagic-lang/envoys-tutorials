@@ -1,6 +1,6 @@
 # Program Dashboard
 
-**Primary field:** Program Document
+**Primary field:** Dashboard Link
 
 School-facing documents and resources linked to a program — proposals, websites, rooming lists, contracts, travel policies, hotel information, flight documents, and more. One record per document per program. The Document Type field selects from a fixed list of recognized document types; if a type isn't listed, use “Other” and set a name in Optional Document Name.
 
@@ -8,14 +8,17 @@ School-facing documents and resources linked to a program — proposals, website
 
 | Field | Type | Description |
 |---|---|---|
-| **Program Document** | formula | Auto-generated: Programs \| Document Type (or Optional Name if “Other”). Primary display identifier. |
+| **Dashboard Link** | formula | Concatenates the Programs field, a space, and the Document field. |
 | **Programs** | link → Programs | The Program this document belongs to. |
-| **Document Type** | singleSelect | Type of document.<br>Options: Proposal · Program Website · Registration Dashboard · Registration Information · RAMPs · Pre-Departure Resources · Get Curious · Photo Album · Faculty Hour-by-Hour · Contract · Travel Policies · Code of Conduct · Participant Agreement · Rooming List · Hotel Information · Final Issued Tickets · Other |
-| **Description** | formula | Auto-populated description of the document type. For “Other” types, shows the free-text name instead. |
-| **Optional Document Name** | singleLineText | Free-text name used when Document Type = “Other”. Do not include the program name — it’s added automatically in the primary field. |
-| **Optional Description** | singleLineText | Custom description for “Other” document types. Overrides the auto-description formula. |
-| **Link to Document** | url | URL of the document (Google Drive, Canva, external link, etc.). |
-| **Shared** | checkbox | Check once this document has been shared with the school or is live in the dashboard. |
+| **Resource Name** | singleSelect | Type of document.<br>Options: Program Proposal · Program Website · Program Deadlines · Registration Status Dashboard · Registration Form Preview · RAMPs · Pre-Departure Resources · Want to be prepared for your program? Click here · Program Photo Album · Faculty Hour-by-Hour Schedule · Program Contract · Travel Policies · Code of Conduct · Participant Agreement Students · Participant Agreement Adults · Rooming List · Hotel Information · Final Flight Information and Tickets · Emergency Flight Disruption Protocol · Other \| Website · Website Photo 1 · Website Photo 2 · Website Photo 3 · Pricing Line · Packing List · Other \| Dashboard |
+| **Resource Description** | formula |  |
+| **Other \| Resource Name** | singleLineText | Free-text name used when Document Type = "Other". Do not include the program name — it's added automatically in the primary field. |
+| **Other \| Resource Description** | singleLineText | Custom description for "Other" document types. Overrides the auto-description formula. |
+| **Resource Link** | multilineText | Document required info (Google Drive, Canva, external link, etc.). |
+| **Active in Dashboard** | checkbox | Check once this document has been shared with the school or is live in the dashboard. |
+| **Created** | createdTime |  |
+| **Manual sort** | manualSort |  |
+| **Utilities \| Sort Key** | singleLineText | System field — do not edit or delete. Text copy of the Manual sort field (drag-and-drop order set in the Program Dashboard & Documents interface) so the Softr School Portal can order resources the same way. Softr can't read manualSort fields directly. |
 
 ## Related tables
 

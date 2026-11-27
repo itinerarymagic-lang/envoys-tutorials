@@ -14,10 +14,11 @@ Currency reference table. Each record is one currency with its exchange rate to 
 | **Associated Country** | link → Countries | The country where this currency is the primary currency. |
 | **Field Staff Profiles** | link → Field Staff Profiles | Field staff whose preferred payment currency is this one. |
 | **Schools** | link → Schools | Schools whose local billing currency is this one. |
+| **Vendors** | link → Vendors | Vendors whose financial details are denominated in this currency. |
 | **Program Field Staff Assignments** | link → Program Field Staff Assignments | Active link — staff assignments where this currency is used for the negotiated salary. |
 | **Vendor Payments** | link → Vendor Payments | Vendor payment requests made in this currency. |
-| **Transactions** | link → Transactions | Transaction records posted in this local currency. |
-| **Vendors** | link → Vendors | Vendors whose financial details are denominated in this currency. |
+| **Expenses** | link → Transactions | Transaction records posted in this local currency. |
+| **Program Field Staff Assignments 2** | link → Program Field Staff Assignments |  |
 
 ## Notes
 

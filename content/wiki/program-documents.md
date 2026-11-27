@@ -1,6 +1,6 @@
 # Program Documents
 
-**Primary field:** Program Document
+**Primary field:** Documents ID
 
 Connecting table of internal operating documents linked to a program -- Hotel Information Documents, Rooming Lists, RAMPs, flight estimates and proposals, TLTs, and ticket issue documents. One record per document per program. Enables us to have a non-restrictive number of associated documents to a program.
 
@@ -8,12 +8,14 @@ Connecting table of internal operating documents linked to a program -- Hotel In
 
 | Field | Type | Description |
 |---|---|---|
-| **Program Document** | formula | Auto-generated: Document Type \| Program Name. Primary display identifier. |
-| **Programs** | link -> Programs | The Program this document belongs to. |
-| **Document Type** | singleSelect | Type of internal document.<br>Options: Hotel Document Information - Rooming List - Field RAMP - Destination RAMP - Medical RAMP - Flight Estimate - Flight Proposal - TLT - Flight Ticket Issued Document - Other |
-| **Link to Document** | url | URL of the document in Google Drive, FPF, or external storage. |
-| **Last Modified** | lastModifiedTime | Last time the Link to Document changed. Tracks when the document was last updated. |
-| **Shared with School** | checkbox | Check once this internal document has been shared externally (e.g. Hotel Document sent to school, RAMP shared with risk team). |
+| **Documents ID** | formula | Concatenates the Programs field, a space, and the Document field. |
+| **Programs** | link → Programs | The Program this document belongs to. |
+| **Docuemnt Name** | singleSelect | Type of internal document.<br>Options: Other · Hotel Document Information · Rooming List · Field RAMP · Destination RAMP · Medical RAMP · Flight Estimate · Flight Proposal · TLT · Flight Ticket Issued Document |
+| **Document Link** | url | URL of the document in Google Drive, FPF, or external storage. |
+| **Last Update Timestamp** | lastModifiedTime |  |
+| **Document Ready** | checkbox | Check once this internal document has been shared externally (e.g. Hotel Document sent to school, RAMP shared with risk team). |
+| **Document Optional Name** | singleLineText | Optional name for Other document type. |
+| **Document Notes** | richText |  |
 
 ## Related tables
 

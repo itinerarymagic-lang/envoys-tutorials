@@ -16,10 +16,10 @@ Priced line items tied to specific vendors — individual quotes or standing rat
 | **Item Description** | multilineText | What exactly is included in this listing — scope, inclusions, exclusions, valid conditions. |
 | **Item Notes** | multilineText | Working notes on this listing — seasonality, validity period, booking conditions, vendor contact for this rate. |
 | **Vendor** | link → Vendors | The vendor this listing belongs to. |
-| **Vendor Name** | lookup | Vendor name pulled from the linked Vendor. |
+| **Vendor Name (from Vendor)** | lookup |  |
 | **Destinations** | lookup | Destination(s) pulled from the linked Vendor. |
 | **Location** | lookup | Location pulled from the linked Vendor. |
-| **Country Code** | lookup | Country code pulled from the linked Vendor. Used in the Listing ID. |
+| **Country Code (from Vendor)** | lookup |  |
 | **Identifier** | autoNumber | Auto-incrementing number. Used in the Vendor Listing ID formula. |
 
 ## Related tables

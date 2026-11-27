@@ -23,6 +23,8 @@ Each record is one price bracket for a confirmed Program. Because the final pric
 | **Tier Total Price** | formula | Calculates the total price by adding land and flight prices for the tier. |
 | **Price Tier Notes** | richText | Notes on assumptions or caveats behind this tier's pricing. |
 | **Number of Students \| SOT** | lookup | Current source-of-truth student count from the linked Program. Determines which tier is active. |
+| **Number of Faculty \| SOT** | lookup | Current source-of-truth student count from the linked Program. Determines which tier is active. |
+| **Number of Field Staff \| SOT** | lookup | Current source-of-truth student count from the linked Program. Determines which tier is active. |
 | **Active Price Range** | formula | Indicates if the number of students is within the tier's active range.<br>Returns: Active Range · Inactive Range |
 | **School's Local Currency** | lookup | The school's billing currency, pulled through the linked Program. Used to display prices in local currency. |
 

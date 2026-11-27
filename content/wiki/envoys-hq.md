@@ -17,18 +17,21 @@ Internal ENVOYS team directory. Each record is one HQ team member. POD assignmen
 | **Phone Country Code** | link → Countries | Country code for this person's phone number. |
 | **Phone** | phoneNumber | Phone number (excluding country code). |
 | **Slack ID** | singleLineText | Slack member ID. Used in Slack notification automations. |
-| **SOFTR Permanent Login Link** | lookup | Permanent Softr login link pulled from the linked Field Staff Profile, if this HQ member also has a field staff record. |
 | **Programs PT Pod** | link → Programs | Programs where this person is the PT Lead. |
 | **Programs OPS Pod** | link → Programs | Programs where this person is the OPS Lead. |
 | **Programs EM Pod** | link → Programs | Programs where this person is the EM Lead. |
 | **Programs S&R Pod** | link → Programs | Programs where this person is the S&R Lead. |
-| **Programs S&R Pod copy** | link → Programs | Programs where this person is the HQ Lead (Emergency Contacts). |
-| **Programs** | link → Programs | Programs where this person is the HQ Blackouts Lead. Consolidated link field added alongside the POD-specific fields. |
+| **POD \| HQ Lead** | link → Programs | Programs where this person is the HQ Lead (Emergency Contacts). |
+| **POD\| HQ Blackout Lead** | link → Programs | Programs where this person is the HQ Blackouts Lead. Consolidated link field added alongside the POD-specific fields. |
 | **I&B Requests Owner** | link → I&B Requests | I&B Requests where this person is the OPS Lead. |
 | **I&B Requests PT Lead** | link → I&B Requests | I&B Requests where this person is the PT Lead. |
 | **Vendor Payments** | link → Vendor Payments | Vendor payment requests submitted by this person. |
 | **Schools** | link → Schools | Schools where this person is the Account Lead. |
-| **Field Staff Profile Link** | link → Field Staff Profiles | If this HQ member also has a field staff record (e.g. they occasionally work in the field), link it here. Used to pull the Softr login link. |
+| **Staff Profile Link** | link → Field Staff Profiles | If this HQ member also has a field staff record (e.g. they occasionally work in the field), link it here. Used to pull the Softr login link. |
+| **Magiclink Reconciliation App** | lookup | Permanent Softr login link pulled from the linked Field Staff Profile, if this HQ member also has a field staff record. |
+| **Employment Status** | singleSelect | Options: Active · Inactive |
+| **POD\| HQ Blackout Lead copy** | link → Programs |  |
+| **POD\| HQ Blackout Lead copy copy** | link → Programs |  |
 
 ## Related tables
 

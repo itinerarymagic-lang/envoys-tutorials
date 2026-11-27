@@ -12,13 +12,12 @@ Destination-level knowledge base — country, city, or regional entries that Pro
 | **Destination Name** | singleLineText | Name of the destination (e.g. Japan, Marseille, Cartagena, America South). Can be a country, city, or region. |
 | **Country** | link → Countries | The country this destination falls within. Drives the Country lookup on Programs. |
 | **Currency** | lookup | Local currency pulled from the linked Country. |
-| **Exchange Rate to USD** | lookup | Exchange rate pulled from the linked Country's currency. |
+| **Currency Exchange Rate to USD** | lookup |  |
 | **Programs** | link → Programs | All Programs running in this destination. |
 | **Locations** | link → Locations | Specific places (city, town, neighborhood, site) within this destination. |
 | **I&B Requests** | link → I&B Requests | I&B Requests that have been built for this destination. |
 | **Vendors** | link → Vendors | Vendors operating in this destination. |
 | **Field Staff \| Country Coordinator** | link → Field Staff Profiles | Field staff designated as Country Coordinator for this destination. |
-| **Field Staff Profiles** | link → Field Staff Profiles | Field staff with expertise in this destination (not necessarily CC-designated). |
 | **Overall Summary** | richText | High-level overview of this destination — what makes it compelling, its character, typical program profile. |
 | **Travel & Logistics** | richText | Visa requirements, airport info, arrival/departure procedures, permits, typical transit options. |
 | **Weather Seasons** | richText | Year-round climate summary — rainy season, dry season, temperature ranges, what to expect month by month. |
@@ -27,6 +26,7 @@ Destination-level knowledge base — country, city, or regional entries that Pro
 | **Cultural Considerations** | richText | Cultural norms, etiquette, local customs, and sensitivities relevant for school groups. |
 | **Other Notes** | multilineText | Miscellaneous notes that don't fit the structured fields above. |
 | **Country Code** | lookup | Country dialing code pulled from the linked Country record. |
+| **Field Staff with Experience** | link → Field Staff Profiles | Field staff with expertise in this destination (not necessarily CC-designated). |
 | **Destination Attachments** | multipleAttachments | Supporting files — maps, guides, reference documents for this destination. |
 
 ## Related tables

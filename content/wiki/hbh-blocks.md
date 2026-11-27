@@ -9,9 +9,12 @@ Individual line items of the Hour-by-Hour itinerary — activities, meals, accom
 | Field | Type | Description |
 |---|---|---|
 | **Id** | formula | Auto-generated identifier: Day + Name + Autonumber. |
-| **Programs** | link → Programs | The Program this block belongs to. System link — do not edit directly. |
-| **Program Status** | lookup | Program Status pulled from the linked Program. |
+| **Program Debrief \| Notes** | multilineText | Debrief notes for this specific block. |
+| **Notes** | richText | Working notes on this block (logistics, special instructions, context). |
+| **Notes for School** | richText | External notes for school visible in school-facing HBH. |
+| **School Comments on Itinerary** | richText | School feedback notes on specific HBH Blocks on School HBH. |
 | **Program** | lookup | Program Name pulled from the linked HBH Day. |
+| **Program Status** | lookup | Program Status pulled from the linked Program. |
 | **Itinerary Day** | link → HBH Days | The day this block is scheduled on. Determines the calendar date. |
 | **Day #** | lookup | Day number pulled from the linked HBH Day. |
 | **Name** | singleLineText | Short label for this itinerary block. |
@@ -26,9 +29,8 @@ Individual line items of the Hour-by-Hour itinerary — activities, meals, accom
 | **Visible To School** | checkbox | When checked, this block appears on the school-facing HBH. |
 | **Program Debrief Required** | checkbox | When checked, this block becomes available to be evaluated in the program debrief. |
 | **Debrief Rating** | singleSelect | Program quality rating for this block, set during debrief.<br>Options: Highlight · Recommended · Acceptable · Caution · Avoid |
-| **Program Debrief \| Notes** | multilineText | Debrief notes for this specific block. |
-| **Notes** | multilineText | Working notes on this block (logistics, special instructions, context). |
 | **autonumber** | autoNumber | System auto-increment. Used in the Id formula. DO NOT DELETE. |
+| **Programs** | link → Programs | The Program this block belongs to. System link — do not edit directly. |
 | **Booking Name** | formula | Display label combining Day #, Name, and autonumber. Used in booking communications and unique, quick identification. |
 | **Booking Priority** | singleSelect | How urgently this booking needs to be resolved.<br>Options: Low · Normal · High · NA |
 | **Date** | lookup | Calendar date pulled from the linked HBH Day from Formula Date. |
@@ -39,23 +41,23 @@ Individual line items of the Hour-by-Hour itinerary — activities, meals, accom
 | **Cost Basis** | singleSelect | How the Unit Cost is multiplied to reach the total forecast cost.<br>Options: Per Group · Per Person · Per Student · Per Adult |
 | **Unit Cost USD** | currency | Cost per unit in USD (per person, per group, etc. depending on Cost Basis). |
 | **Total Forecast Cost USD** | formula | Calculated total: Unit Cost × participant count (from Version), based on Cost Basis. |
-| **Quoted Total Cost** | currency | Actual quoted or invoiced cost IN USD, entered manually once a vendor confirms pricing. Distinct from the forecast Total Forecast Cost. |
+| **Quoted Total Cost USD** | currency | Actual quoted or invoiced cost IN USD, entered manually once a vendor confirms pricing. Distinct from the forecast Total Forecast Cost. |
 | **Total No. of Participants (Versions)** | lookup | Total participants from the linked Program Version. Used when Cost Basis = Per Person. Do not touch. |
 | **Staff (Versions)** | lookup | Staff count from the linked Program Version. Do not touch. |
 | **Faculty (Versions)** | lookup | Faculty count from the linked Program Version. Do not touch. |
 | **Students (Versions)** | lookup | Student count from the linked Program Version. Do not touch. |
 | **Local Amount** | currency | Cost in the destination's local currency, entered manually. Used to calculate Local Amount USD via the exchange rate. |
-| **Local Currency** | lookup | Destination currency pulled from the linked Program. |
+| **Currency** | lookup |  |
 | **Fx Rate Used** | lookup | Exchange rate pulled from the linked Program. Used to convert Local Amount to USD. |
-| **Local Amount USD** | formula | If Local Amount is blank, returns Quoted Total Cost; otherwise converts Local Amount ÷ Fx Rate. Used to figure out Quoted Total Cost in USD. |
+| **Local Amount to USD** | formula | Amount in USD with current date's exchange rate. |
 | **Confirmed Payment Date** | date | Date the payment for this block was confirmed as received by the vendor. |
 | **AdvancePaidFlag** | formula | Returns "Completed" if Payment Status is not "Payment Needed" or "Deposit Made". Used in booking dashboards. |
 | **BookingFlag** | formula | Returns "Completed" if Booking Status is "Booking Made", "No Booking Needed", or "Field Booking Needed". |
-| **Estimate / Quote Difference** | formula | Difference between Total Forecast Cost and Quoted Total Cost. Positive = over budget. |
-| **sequence_order** | number | Internal sequence number for ordering blocks in automations and exports. |
+| **Forecast / Quote Difference** | formula |  |
 | **Visible For Staff** | checkbox | When checked, this block is visible in the field staff view of the itinerary. |
-| **Notes for School** | richText | External notes for school visible in school-facing HBH. |
-| **School Comments on Itinerary** | richText | School feedback notes on specific HBH Blocks on School HBH. |
+| **Extension \| Location Name** | lookup |  |
+| **Extension \| Category Name** | lookup |  |
+| **Extension External HBH \| Sync Key** | singleLineText | Permanent row identity for the External HBH Google Sheet sync. Set once to the block's first record ID and carried forward unchanged every time the sync recreates the block. Do not edit. |
 
 ## Related tables
 

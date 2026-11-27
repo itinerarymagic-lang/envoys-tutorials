@@ -10,18 +10,18 @@ Chart-of-accounts tags provided by Finance, used across Allocations, Vendor Paym
 
 | Field | Type | Description |
 |---|---|---|
-| **Chart of Accounts Reference** | multilineText | ✍️ Full chart of accounts line item name as defined by Finance. Primary identifier — must match the external accounting system exactly. |
+| **Chart of Accounts Reference** | formula | ✍️ Full chart of accounts line item name as defined by Finance. Primary identifier — must match the external accounting system exactly. |
 | **COA Code** | multilineText | ✍️ Numeric code for this line item (e.g. 5110, 5210). Used to match rollup filters in the Programs table FIN \| Reconciled fields. |
-| **COA Group** | singleSelect | ✍️ Top-level accounting category this line belongs to.<br>Options: Assets · Liabilities · Equity · Income · Cost of Goods Sold · General & Administrative · Labor Costs · Program Development · Other Income & Expenses |
-| **COA Sub-Group** | singleSelect | ✍️ More granular classification within the COA Group.<br>Options: Cash & Bank Accounts · Accounts Receivable (A/R) · Other Current Assets · Fixed Assets · Other Assets · Accounts Payable (A/P) · Other Current Liabilities · Long-Term Liabilities · Equity · Transport (Air) · Travel Logistics · Staffing · Operations Assistance · Additional Participant Salary · Essentials · SWAG · Other · External Consulting · Insurance, Corporate Taxes, Fees & Permits · Equipment, Office & Systems · Training, Events & Program Development · Leadership & Teams · Sales & Marketing · Other G&A · Contractors & International Payroll · Payroll - US · Program Development · Other Income · Other Expenses |
+| **COA Group** | singleSelect | ✍️ Top-level accounting category this line belongs to.<br>Options:  · Assets · Liabilities · Equity · Income · Cost of Goods Sold · General & Administrative · Labor Costs · Program Development · Other Income & Expenses · Labor Costs & Program Development Internal · Program Development - External |
+| **COA Sub-Group** | singleSelect | ✍️ More granular classification within the COA Group.<br>Options:  · Cash & Bank Accounts · Accounts Receivable (A/R) · Other Current Assets · Fixed Assets · Other Assets · Accounts Payable (A/P) · Other Current Liabilities · Long-Term Liabilities · Equity · Transport (Air) · Travel Logistics · Staffing · Operations Assistance · Additional Participant Salary · Essentials · SWAG · Other · External Consulting · Insurance, Corporate Taxes, Fees & Permits · Equipment, Office & Systems · Training, Events & Program Development · Leadership & Teams · Sales & Marketing · Other G&A · Contractors & International Payroll · Payroll - US · Program Development · Other Income · Other Expenses · Program Income · Non-Travel Income · Credit Cards · Non-Travel Expenses · Program Development - Internal |
 | **Airtable Finance Reference** | multilineText | ✍️ Internal Airtable label used when referencing this account in automations or formulas. May differ slightly from the COA Reference. |
-| **Airtable Reconciliation Visibility** | singleSelect | ✍️ Controls which team's reconciliation view this account appears in.<br>Options: Finance Team · Field Related · HQ Related |
 | **COA Description** | multilineText | ✍️ Plain-language explanation of what expenses belong to this account. Written by Finance. |
 | **Allocations** | link → Allocations | ✍️ All Allocation records tagged with this COA code. |
 | **Vendor Payments** | link → Vendor Payments | ✍️ All Vendor Payment records classified under this COA code. |
-| **Income** | singleLineText | ⚠️ ✍️ Orphaned. Was a link to the Income table, which no longer exists. |
+| **Visible for ADMIN** | checkbox |  |
 | **Visible For HQ Office Expenses** | checkbox | ✍️ When checked, this account appears as an option when reconciling HQ office expenses. |
 | **Visible For Program Related Expense** | checkbox | ✍️ When checked, this account appears as an option when reconciling program-related expenses. |
+| **Vendor Payments copy** | link → Vendor Payments |  |
 
 ## Related tables
 

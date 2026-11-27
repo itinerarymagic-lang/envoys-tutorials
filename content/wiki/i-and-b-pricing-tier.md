@@ -25,6 +25,8 @@ Each record is one price bracket for a given student-count range. A single I&B R
 | **I&B Tier Top Estimated Profit** | currency | Expected profit for this tier, using Tier Max Students. |
 | **Pricing Tier Notes** | richText | Notes on assumptions or caveats behind this tier's pricing. |
 | **Timestamp** | lastModifiedTime | Last time any field on this tier was changed. |
+| **I&B Tier Flight Price per Student USD** | currency |  |
+| **I&B Tier Total Price** | formula | Displays the sum of land and flight price per student for this tier. |
 
 ## Related tables
 

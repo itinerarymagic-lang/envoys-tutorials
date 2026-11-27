@@ -16,21 +16,23 @@ Costs not tracked in the HBH itinerary blocks, such as Preparation Days pay, Ess
 | **Number of Field Staff \| SOT** | lookup | Field staff count pulled from the linked Program. Used when Cost Basis = Per Adult. |
 | **Total No. of Participants \| SOT** | lookup | Total participant count pulled from the linked Program. Used when Cost Basis = Per Person. |
 | **Name** | singleLineText | Cost line label. |
-| **Comments** | multilineText | Notes on assumptions, breakdown, or context for this cost. |
-| **Budget** | formula | Calculated cost: Unit Price × the participant count defined by Cost Basis, multiplied by No. Pax and # Days where applicable. Returns 0 if Included? = false. *SEE NOTES |
+| **Comments** | richText | Notes on assumptions, breakdown, or context for this cost. |
+| **Budget USD** | formula |  |
 | **Unit Price** | currency | Cost per unit — per person, per student, per group, etc. depending on Cost Basis. |
 | **Cost Basis** | singleSelect | How the unit price is multiplied to reach the total.<br>Options: Per Group · Per Person · Per Student · Per Adult · N/A · Per Staff |
 | **Included?** | singleSelect | Whether this cost line is active and included in the Budget calculation. Set to false to exclude without deleting the row. Origin comes from I&B sheet.<br>Options: true · false |
 | **No. Pax** | number | Multiplier for certain fields. Determined from I&B sheet. If Cost Basis is blank, then Budget is determined with this field as [{No.Pax}*{No. Days}*{Unit Price}]. |
 | **# Days** | number | Number of days this cost applies to. Multiplied into the Budget formula alongside No. Pax when Cost Basis is blank. |
 | **Program Versions** | link → Program Versions | The Program Version (Budget, Quote, or Execution) this cost row belongs to. Determines which AC rollup (formulas between tables) on Programs it feeds. |
-| **Version (from Program Versions)** | lookup | Version label pulled from the linked Program Version record (Budget / Quote / Execution). |
+| **Version (Lookup)** | lookup | Version label pulled from the linked Program Version record (Budget / Quote / Execution). |
 | **Total No. of Participants (from Program Versions)** | lookup | Total participant count from the linked Program Version. Used in Budget formula when Cost Basis = Per Person. IMPORTANT: Not the same as SOT. |
 | **Staff (from Program Versions)** | lookup | Staff count from the linked Program Version. Used in Budget formula when Cost Basis = Per Adult. IMPORTANT: Not the same as SOT. |
 | **Faculty (from Program Versions)** | lookup | Faculty count from the linked Program Version. Used in Budget formula when Cost Basis = Per Adult. IMPORTANT: Not the same as SOT. |
 | **Students (from Program Versions)** | lookup | Student count from the linked Program Version. Used in Budget formula when Cost Basis = Per Student. IMPORTANT: Not the same as SOT. |
 | **Manual sort** | manualSort | Controls display order within a Program Version's cost list. Automatic Field. |
-| **Quoted Cost USD** | currency | Actual confirmed cost for this line item, entered manually once a quote or invoice is received. Distinct from the calculated Budget field. |
+| **Closing Cost USD** | currency | Actual confirmed cost for this line item, entered manually once a quote or invoice is received. Distinct from the calculated Budget field. |
+| **Preparation Days** | lookup |  |
+| **Number of Ground Days \| SOT** | lookup |  |
 
 ## Related tables
 
