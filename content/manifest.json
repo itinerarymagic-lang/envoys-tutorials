@@ -34,6 +34,11 @@
       "name": "GLOBAL",
       "rows": [
         {
+          "id": "central-hub",
+          "title": "Central Hub",
+          "video": "https://drive.google.com/file/d/1CoLIX9fWXa8QF69ZeUqjhXa8vR90UIAP/preview"
+        },
+        {
           "id": "reconciliation-app",
           "title": "Reconciliation App",
           "video": "https://drive.google.com/file/d/1LckzQ0vk9GoAcBlaOEUfeOw0KOfA7ufk/preview"
