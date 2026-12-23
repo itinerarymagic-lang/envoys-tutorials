@@ -1,4 +1,4 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagDq64FFAWiSFutE" target="_blank" rel="noopener">Envoys Toolkit</a> is our library for templates and external tools. It is the source of truth, so everyone uses the latest version instead of different copies in Drive.
+Envoys Toolkit is our library for templates and external tools. It is the source of truth, so everyone uses the latest version instead of different copies in Drive.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click Envoys Toolkit.
 

@@ -1,4 +1,4 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagAPorxTIhm91dJL" target="_blank" rel="noopener">Programs</a> is the most important page in Airtable. It holds the general information for every program, and all teams use it.
+Programs is the most important page in Airtable. It holds the general information for every program, and all teams use it.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click Programs.
 
@@ -20,7 +20,7 @@ The list shows each program's status, start date and the days left until it star
 
 **Program Name:** if you need to rename a program, do it here. Keep the name clean and consistent, with no version numbers. It is the name schools will see.
 
-**Destination:** choose from the list. If yours is missing, do not add it here. Add it in <a href="https://airtable.com/appi7EFBj8bLjhbHj/pag3M3dkzwV0Q7QXS" target="_blank" rel="noopener">Destinations and Locations</a>. Start with a capital letter and check that it is not a duplicate.
+**Destination:** choose from the list. If yours is missing, do not add it here. Add it in Destinations and Locations. Start with a capital letter and check that it is not a duplicate.
 
 **Program Category:** choose the category from the list.
 
@@ -132,4 +132,4 @@ Meetings are created automatically. If one is missing, click Add meeting. You ca
 
 ## Before You Go
 
-This page will keep changing with our needs. If you need something added, send a <a href="https://airtable.com/appWyRbhCbYnDb017/pagYnl8uzuzqBoWPT/form" target="_blank" rel="noopener">tech ticket</a>. For more specific tasks, use your own team's dashboards. You can find them from <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagOzhKVrmnGOW07r" target="_blank" rel="noopener">Central Hub</a>.
+This page will keep changing with our needs. If you need something added, send a tech ticket. For more specific tasks, use your own team's dashboards. You can find them from Central Hub.

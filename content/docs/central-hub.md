@@ -1,4 +1,4 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagOzhKVrmnGOW07r" target="_blank" rel="noopener">Central Hub</a> is the starting point in Airtable. It brings our important links and team spaces together in one place. The page will keep growing, so check it often.
+Central Hub is the starting point in Airtable. It brings our important links and team spaces together in one place. The page will keep growing, so check it often.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click Central Hub.
 
@@ -11,7 +11,7 @@ The links everyone at Envoys may need. Click Open and the link opens in a new ta
 **<a href="https://envoys-reconciliations.softr.app/" target="_blank" rel="noopener">Reconciliation App</a>**
 Use it to do your reconciliations. If you are already logged in, you go straight to your own page. If not, it asks you to sign in. For the full process, see the <a href="https://itinerarymagic-lang.github.io/envoys-tutorials/tutorial.html?id=reconciliation-app" target="_blank" rel="noopener">Reconciliation App tutorial</a>.
 
-**<a href="https://airtable.com/appWyRbhCbYnDb017/pagYnl8uzuzqBoWPT/form" target="_blank" rel="noopener">Tech Ticket System</a>**
+**Tech Ticket System**
 Anything related to tech must be submitted here:
 
 - Something is broken (a bug)
@@ -30,17 +30,17 @@ The website you are on now. It has the video tutorials, written guides and syste
 
 Each card takes you to that team's main interface page:
 
-- <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagAPorxTIhm91dJL" target="_blank" rel="noopener">ENVOYS General</a>
-- <a href="https://airtable.com/appi7EFBj8bLjhbHj/paggKKJTyeTwHs9dP" target="_blank" rel="noopener">PT / EM</a>
-- <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagT7CUTNL2vYHMU7" target="_blank" rel="noopener">OPS</a>
-- <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagS8Unw8xHY9uo4m" target="_blank" rel="noopener">S&R</a>
-- <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagNO092bbL7VGj7O" target="_blank" rel="noopener">FINANCE</a>
+- ENVOYS General
+- PT / EM
+- OPS
+- S&R
+- FINANCE
 
 ---
 
 ## ENVOYS Brain
 
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagIHfxdEhkIQKYtg" target="_blank" rel="noopener">ENVOYS Brain</a> lets you look at how the data behind our interfaces is built. Use it when:
+ENVOYS Brain lets you look at how the data behind our interfaces is built. Use it when:
 
 - You need to find the data behind something you see in an interface
 - The way things are organized needs to change, and you need to see the current structure first

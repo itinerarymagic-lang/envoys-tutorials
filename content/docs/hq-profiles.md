@@ -1,4 +1,4 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagyORKIsi4kwCdLX" target="_blank" rel="noopener">ENVOYS HQ Profiles</a> has the information linked to your account. Many automations use it, so it is very important to keep it updated.
+ENVOYS HQ Profiles has the information linked to your account. Many automations use it, so it is very important to keep it updated.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click ENVOYS HQ Profiles.
 

@@ -1,8 +1,8 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagvGCROMPEDwEzhm" target="_blank" rel="noopener">QC Checks</a> are the checklists every team completes while we create a program. They make sure everything is ready before it starts.
+QC Checks are the checklists every team completes while we create a program. They make sure everything is ready before it starts.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click QC Checks.
 
-A program's checklist is created automatically when the program is added to <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagAPorxTIhm91dJL" target="_blank" rel="noopener">Programs</a>.
+A program's checklist is created automatically when the program is added to Programs.
 
 ---
 
@@ -117,4 +117,4 @@ When your team's checks are done, share them with the pod:
 
 ---
 
-Keep your checks up to date, so every team knows what is ready and what still needs attention. If something is not working, send a <a href="https://airtable.com/appWyRbhCbYnDb017/pagYnl8uzuzqBoWPT/form" target="_blank" rel="noopener">tech ticket</a>.
+Keep your checks up to date, so every team knows what is ready and what still needs attention. If something is not working, send a tech ticket.

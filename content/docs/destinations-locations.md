@@ -1,4 +1,4 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pag3M3dkzwV0Q7QXS" target="_blank" rel="noopener">Destinations and Locations</a> is our destination guide. It keeps everything we know about each destination in one place.
+Destinations and Locations is our destination guide. It keeps everything we know about each destination in one place.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click Destination and Locations.
 

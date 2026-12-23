@@ -1,4 +1,4 @@
-Use <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagZABvUEuTLP6iaL" target="_blank" rel="noopener">Payment Requests</a> to ask Finance to make a payment. It is for anyone who is not on the OPS team. OPS has its own page, called Vendor Payments, for program payments.
+Use Payment Requests to ask Finance to make a payment. It is for anyone who is not on the OPS team. OPS has its own page, called Vendor Payments, for program payments.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click Payment Requests.
 
@@ -8,12 +8,12 @@ Use <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagZABvUEuTLP6iaL" target="_
 
 If the vendor is already registered, skip this step.
 
-1. Click <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagDBBK5ToGXD8r6O/form" target="_blank" rel="noopener">Register New Vendor</a>. It opens a form.
+1. Click Register New Vendor. It opens a form.
 2. Fill in the vendor's information.
 3. Complete the financial and banking details. Make sure they are all correct.
 4. Click Submit.
 
-The address in the financial details can be different from the vendor's full address, so check both. If you have questions, send a <a href="https://airtable.com/appWyRbhCbYnDb017/pagYnl8uzuzqBoWPT/form" target="_blank" rel="noopener">tech ticket</a>.
+The address in the financial details can be different from the vendor's full address, so check both. If you have questions, send a tech ticket.
 
 ---
 

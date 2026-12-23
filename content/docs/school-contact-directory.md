@@ -1,4 +1,4 @@
-The <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagg7dnlZvlajCr0D" target="_blank" rel="noopener">School's Contact Directory</a> is a list of our schools and the people who work there.
+The School's Contact Directory is a list of our schools and the people who work there.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click School's Contact Directory.
 

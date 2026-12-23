@@ -1,4 +1,4 @@
-The <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagS0VnQsZx2uOQjY" target="_blank" rel="noopener">I&B Requests</a> page shows where our Itinerary & Budget (I&B) requests stand. It is an overview to keep everyone informed, including PT and EM.
+The I&B Requests page shows where our Itinerary & Budget (I&B) requests stand. It is an overview to keep everyone informed, including PT and EM.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click I&B Requests.
 

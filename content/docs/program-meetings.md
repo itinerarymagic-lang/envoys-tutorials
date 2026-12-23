@@ -1,4 +1,4 @@
-<a href="https://airtable.com/appi7EFBj8bLjhbHj/pagwmIB1U1hQkoNy3" target="_blank" rel="noopener">Program Meetings</a> shows all the meetings for each program and lets you send them to Google Calendar.
+Program Meetings shows all the meetings for each program and lets you send them to Google Calendar.
 
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click Program Meetings.
 
