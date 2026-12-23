@@ -1,71 +1,120 @@
 <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagvGCROMPEDwEzhm" target="_blank" rel="noopener">QC Checks</a> are the checklists every team completes while we create a program. They make sure everything is ready before it starts.
 
-Before, each team had its own sheet, so we only saw the full picture in the final email before the program. Now everyone can follow the checks of every area in one place.
-
 **Where to find it:** open Airtable, go to ENVOYS | GENERAL and click QC Checks.
 
 A program's checklist is created automatically when the program is added to <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagAPorxTIhm91dJL" target="_blank" rel="noopener">Programs</a>.
 
 ---
 
-## See Every Area
+## The ENVOYS Tab
 
-The ENVOYS tab shows every program and all five areas: EM, OPS, S&R, Flights and Finance.
+The first tab shows every program and every team together.
 
-- **Overall:** the status of the whole program.
-- **Open Areas:** the teams that still have checks to finish.
-- **Status, Owner and Due:** shown for each area. By default, checks are due 15 days before the program starts.
-
----
-
-## Find a Program
-
-- Search by program name, or choose one or more programs from the list.
-- Choose an owner to see only their programs.
-- Click Pending, Flagged or Complete to filter by status.
-- **In scope only** is already on. It shows confirmed programs that have not started yet. Turn it off to see the rest.
-- Click Reset filters to start again.
+- **Start, Days and Program Status:** the program's start date, days left and current status.
+- **Overall:** the status of all the program's checks.
+- **Open Areas:** the teams that are not finished.
+- **Status, Owner and Due:** scroll to the right to see them for each team. By default, checks are due 15 days before the program starts.
 
 ---
 
-## Update Your Checks
+## Filters
 
-1. Open your team's tab.
-2. Find the program. Each column is one check.
-3. Click the check and choose its status.
+- **Programs:** choose one or more programs from the list.
+- **Owner or POD lead:** see only the programs of one or more people.
+- **Search:** type part of the program's name.
+- **Pending:** there are checks left to finish.
+- **Flagged:** at least one check has a problem.
+- **Complete:** everything is done.
+- **In scope only:** already on. It shows only confirmed programs that have not started yet. Turn it off to see all programs.
 
-**Check statuses:**
+The boxes below the filters count the programs in each status. To start over, click Reset filters.
+
+---
+
+## Sorting
+
+Click any column header to sort the list, such as Program, Start, Program Status or Due. Click it again to reverse the order. The arrow shows which column is sorting the list.
+
+---
+
+## One Program at a Time
+
+1. Click the program's name in the list.
+2. The program view opens, with its key information at the top.
+3. Scroll down to see all of its checks, team by team.
+4. Click Back to list to return.
+
+Use the program view to work on one program. Use the list to see several programs at once.
+
+If you change tabs with a program open, it stays open and that team's checks move to the top.
+
+---
+
+## Update a Check
+
+Click the check and choose its status:
 
 - **Clear:** it is done.
 - **Flag:** there is a problem.
 - **N/A:** it does not apply to this program.
 - **Pending:** it still needs to be done.
+- **Handled by Staff:** field staff will take care of it. Only for OPS items.
 
-The area's status updates by itself:
+The team's status updates by itself. EM checks have their own options, such as Done or Not done.
 
-- **Flagged:** at least one check has a flag.
-- **Complete:** every check is Clear or N/A.
-- **Pending:** there are still checks to finish.
-
-When all five areas are Complete, the program is Complete.
+In the program view, each team can also write QC Notes and change how many days before the start its checks are due.
 
 ---
 
-## What Each Team Checks
+## EM
 
-**EM:** follows the stages of the program, starting with the LOI registration period. Many checks are simply Done or Not done.
-
-**S&R:** organized by the days left before the program: 120, 90, 60, 30 and 15. It covers staff, training, contracts and medical kits.
-
-**OPS:** general checks for DMCs, the HBH and the Field Program Folder (FPF), meals and prep days. Click the arrow next to a program to open its items: hotels, transportation, trains and activities.
-
-- Items are added automatically from the HBH when a confirmed program is within 60 days of starting.
-- To add one yourself, click Add item.
-
-**Flights:** ticket dates, times and flight numbers match the HBH, and traveler details are correct.
-
-**Finance:** invoices, credit cards, field cash and staff payments.
+The checks follow the stages of the program, starting with the LOI registration period.
 
 ---
 
-Keep your checks up to date, so every team can see what is ready and what still needs attention. If something is not working, send a <a href="https://airtable.com/appWyRbhCbYnDb017/pagYnl8uzuzqBoWPT/form" target="_blank" rel="noopener">tech ticket</a>.
+## OPS
+
+**General checks:** DMC, HBH and Field Program Folder (FPF), meals, metro and prep days.
+
+**OPS QC Items:** one item for each hotel stay, transportation vendor, train and activity, with its own checks.
+
+1. Make sure the latest hour by hour (HBH) is updated in Airtable. This is very important, because the items come from it.
+2. Open the program in the OPS tab and scroll to OPS QC Items.
+3. Click Create QC Items from HBH. It takes a few seconds.
+4. Review the items. If one says "vendor not assigned", the vendor is missing in the HBH.
+5. If something is missing, click Add item, choose the type, write the name and click Add.
+
+If the HBH changes later, update it first and then click Rebuild QC Items from HBH. It updates the items without duplicating them.
+
+---
+
+## S&R
+
+The checks are organized by the days left before the program: 120, 90, 60, 30 and 15. They cover staff, training, contracts and safety equipment.
+
+---
+
+## Flights
+
+Tickets, dates, flight numbers and travelers match, and everything is saved in the FPF.
+
+---
+
+## Finance
+
+Invoices, credit cards, field cash, card limits and staff payments.
+
+---
+
+## Print PDF
+
+When your team's checks are done, share them with the pod:
+
+1. Open the program and find your team's section.
+2. Click Print PDF at the top of the section.
+3. In the print window, choose Save as PDF and set the layout to Landscape. In Portrait, some columns are cut off.
+4. Attach the PDF to the email you send to the rest of the pod, to show that everything has been checked.
+
+---
+
+Keep your checks up to date, so every team knows what is ready and what still needs attention. If something is not working, send a <a href="https://airtable.com/appWyRbhCbYnDb017/pagYnl8uzuzqBoWPT/form" target="_blank" rel="noopener">tech ticket</a>.
