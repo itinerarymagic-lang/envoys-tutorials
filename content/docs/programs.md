@@ -20,7 +20,7 @@ The list shows each program's status, start date and the days left until it star
 
 **Program Name:** if you need to rename a program, do it here. Keep the name clean and consistent, with no version numbers. It is the name schools will see.
 
-**Destination:** choose from the list. If yours is missing, do not add it here. Add it in <a href="https://airtable.com/appi7EFBj8bLjhbHj/pagTG7HuWDHbC49o6" target="_blank" rel="noopener">Destinations and Locations</a>. Start with a capital letter and check that it is not a duplicate.
+**Destination:** choose from the list. If yours is missing, do not add it here. Add it in <a href="https://airtable.com/appi7EFBj8bLjhbHj/pag3M3dkzwV0Q7QXS" target="_blank" rel="noopener">Destinations and Locations</a>. Start with a capital letter and check that it is not a duplicate.
 
 **Program Category:** choose the category from the list.
 
