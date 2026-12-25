@@ -97,8 +97,13 @@
     },
     {
       "name": "EM",
-      "status": "coming-soon",
-      "rows": []
+      "rows": [
+        {
+          "id": "program-dashboard-documents",
+          "title": "Program Dashboard & Documents",
+          "video": "https://drive.google.com/file/d/1dEJPW4C3y2JI_lw8XK7vHsxUODBUSlZ2/preview"
+        }
+      ]
     },
     {
       "name": "OPS",
