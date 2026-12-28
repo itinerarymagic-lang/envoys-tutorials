@@ -184,8 +184,13 @@
     },
     {
       "name": "S&R",
-      "status": "coming-soon",
-      "rows": []
+      "rows": [
+        {
+          "id": "sr-tutorials",
+          "title": "S&R Tutorials",
+          "video": "https://drive.google.com/file/d/1nMVXgXdPvMOgvR35tcluDQ2GLUc0cMBv/preview"
+        }
+      ]
     },
     {
       "name": "FINANCE",
