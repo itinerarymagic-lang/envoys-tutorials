@@ -107,6 +107,11 @@
           "id": "program-participants",
           "title": "Program Participants",
           "video": "https://drive.google.com/file/d/1SmETn8JuOCzn6x5Cy7jR9P9JHdIw-XAG/preview"
+        },
+        {
+          "id": "stripe-payments-dashboard",
+          "title": "Stripe Payments Dashboard",
+          "video": "https://drive.google.com/file/d/1tyCiNpJkBwET_iQIMeDoo8FhJl5SQgvB/preview"
         }
       ]
     },
