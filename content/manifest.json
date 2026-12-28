@@ -189,8 +189,68 @@
     },
     {
       "name": "FINANCE",
-      "status": "coming-soon",
-      "rows": []
+      "rows": [
+        {
+          "id": "upload-bank-statements",
+          "title": "Upload Bank Statements",
+          "video": "https://drive.google.com/file/d/11geG2eVaKvUEd1DV50_UEYzMUYHeAwcQ/preview"
+        },
+        {
+          "id": "program-income",
+          "title": "Program Income",
+          "video": "https://drive.google.com/file/d/1-737JCLH5dSrSaPaUC4L6wp8ycuFj9DD/preview"
+        },
+        {
+          "id": "invoice-requests",
+          "title": "Invoice Requests",
+          "video": "https://drive.google.com/file/d/104c9kUCGdiw5DPiYLKFBrbq3THQHEfN5/preview"
+        },
+        {
+          "id": "program-pricing-tiers",
+          "title": "Program Pricing Tiers",
+          "video": "https://drive.google.com/file/d/18neCgwluVCjGVBqYx72rmKTM4aTVYnMC/preview"
+        },
+        {
+          "id": "reconciliation-tracking",
+          "title": "Reconciliation Tracking",
+          "video": "https://drive.google.com/file/d/1LTuAQ8ru49ckBWGhW6e4tBo-8y8ew4Hc/preview"
+        },
+        {
+          "id": "bank-statements",
+          "title": "Bank Statements",
+          "video": "https://drive.google.com/file/d/1slO1rfH4GvqupwIa279EPV9fmWSxc4Bh/preview"
+        },
+        {
+          "id": "finance-vendor-payments",
+          "title": "Vendor Payments",
+          "video": "https://drive.google.com/file/d/18F79WCNT44avQXWpgGUrZpqZwu61petW/preview"
+        },
+        {
+          "id": "staff-field-expenses",
+          "title": "Staff Field Expenses",
+          "video": "https://drive.google.com/file/d/1W2emUte2wAYTPfkHqU_2wq8MP8JMtObK/preview"
+        },
+        {
+          "id": "staff-salaries",
+          "title": "Staff Salaries",
+          "video": "https://drive.google.com/file/d/1GjK3azuEb6s6TJutJMo6seRfj7u_xWPq/preview"
+        },
+        {
+          "id": "inventory-hub",
+          "title": "Inventory Hub",
+          "video": "https://drive.google.com/file/d/1vOzr5tp_L92lZBH6YJlVZO9f5ypF2sCv/preview"
+        },
+        {
+          "id": "finance-dashboard",
+          "title": "Finance Dashboard",
+          "video": "https://drive.google.com/file/d/1GKzyWNr3cmqToaKMcVS6n_ES3pAADaTM/preview"
+        },
+        {
+          "id": "chart-of-accounts",
+          "title": "Chart of Accounts",
+          "video": "https://drive.google.com/file/d/1VHhfBYLayvzyEJ_F_msXVuH8JpN6OoAT/preview"
+        }
+      ]
     },
     {
       "name": "System Wiki - Live Schema",
